@@ -1,0 +1,14 @@
+{
+  "name": "droplopay",
+  "version": "1.0.0",
+  "description": "Official Node.js SDK for DroploPay — accept bKash, Nagad, Rocket & bank payments in Bangladesh.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts"],
+  "engines": { "node": ">=18" },
+  "keywords": ["droplopay", "bkash", "nagad", "rocket", "payment", "gateway", "bangladesh"],
+  "homepage": "https://droplopay.com",
+  "repository": { "type": "git", "url": "git+https://github.com/droplopay/droplopay-node.git" },
+  "bugs": { "url": "https://github.com/droplopay/droplopay-node/issues" },
+  "license": "MIT"
+}
